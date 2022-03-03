@@ -55,7 +55,7 @@
 |Name|Description|Ref|Since|
 |--- |--- |--- |--- 
 |Charnet|Computes the trees, tripartitions and clusters contained in a phylogenetic network.||3.0.0|
-|Cmpnets|Computes the dissimilarity between two phylogenetic networks.||3.0.0|
+|[Cmpnets](https://github.com/NakhlehLab/PhyloNet/wiki/Cmpnets-Command)|Computes the dissimilarity between two phylogenetic networks.||3.0.0|
 |LCA|Computes the least common ancestor of a group of nodes in a tree.||3.0.0|
 |MAST|Computes a Maximum Agreement Subtree of a pair of trees.||3.0.0|
 |SymmetricDifference|Computes the symmetric difference, also known as the Robinson-Foulds (RF) distance, between two trees.||3.0.0|
