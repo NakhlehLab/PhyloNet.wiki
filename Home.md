@@ -1,8 +1,7 @@
 Welcome to the PhyloNet wiki!
 
 
-
-[PhyloNet homepage](https://bioinfocs.rice.edu/phylonet)
-
-This is the link for commands and their detailed usage.
-[List of PhyloNet commands](https://wiki.rice.edu/confluence/display/PHYLONET/List+of+PhyloNet+Commands)
+#  Usage
+* [PhyloNet homepage](https://bioinfocs.rice.edu/phylonet)
+* [General overview](https://wiki.rice.edu/confluence/display/PHYLONET/PhyloNet+3+General+Overview)
+* [List of PhyloNet commands](https://wiki.rice.edu/confluence/display/PHYLONET/List+of+PhyloNet+Commands)
