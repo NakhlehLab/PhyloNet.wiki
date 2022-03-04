@@ -1,4 +1,5 @@
 ## Methods for Species Network and Tree Inference
+You can refer to [List of commands](https://wiki.rice.edu/confluence/display/PHYLONET/List+of+PhyloNet+Commands)
 |Name|Description|Ref|Since|
 |--- |--- |--- |--- |
 |MCMC_SEQ|Bayesian MCMC posterior estimation of phylogenetic networks and gene trees on sequences from multiple independent loci.|here|3.6.1|
